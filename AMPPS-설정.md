@@ -103,3 +103,7 @@ https://github.com/PROJECTLAMA/lama.git
 
 ![](https://github.com/PROJECTLAMA/lama/blob/storage/ampps/%E1%84%89%E1%85%B3%E1%84%8F%E1%85%B3%E1%84%85%E1%85%B5%E1%86%AB%E1%84%89%E1%85%A3%E1%86%BA%202015-10-01%20%E1%84%8B%E1%85%A9%E1%84%92%E1%85%AE%205.05.47.png)
 
+
+코딩 작업은 local에서 진행하고
+
+코딩이 완료되면 github에 최종본을 커밋 후 서버 담당자가 운영서버에 반영한다.
