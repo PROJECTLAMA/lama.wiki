@@ -210,6 +210,7 @@ CREATE TABLE `LAMA_FRIEND` (
 * Hostname : localhost
 * username : gaeyoucom
 * password : lamapw
+
 입력후 Test Connection 한다.
 
 ![](https://github.com/PROJECTLAMA/lama/blob/storage/ampps/%EC%8A%A4%ED%81%AC%EB%A6%B0%EC%83%B7%202015-10-02%20%EC%98%A4%ED%9B%84%207.03.38.png)
