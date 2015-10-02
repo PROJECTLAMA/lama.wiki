@@ -181,3 +181,46 @@ CREATE TABLE `LAMA_FRIEND` (
 > milestone 브랜치는 기본골격을 만든 샘플이니, 실제작업은 master 브랜치나, 본인이 직접 브랜치를 만들어서 작업하시면 됩니다.
 
 > 코딩이 완료되면 master 브랜치에 최종본을 커밋 후 서버 담당자가 운영서버에 반영한다.
+
+
+# MySQL Workbench 사용하기
+
+> MySQL Workbench는 mysql용 GUI 툴입니다.
+
+http://dev.mysql.com/downloads/file.php?id=457796 에 접속해서 로그인/회원가입한다. (오라클 로그인)
+
+<a href="http://dev.mysql.com/downloads/file.php?id=457796" target="_blank">MySQL Workbench 다운로드</a>
+
+![](https://github.com/PROJECTLAMA/lama/blob/storage/ampps/%EC%8A%A4%ED%81%AC%EB%A6%B0%EC%83%B7%202015-10-02%20%EC%98%A4%ED%9B%84%207.02.04.png)
+
+![](https://github.com/PROJECTLAMA/lama/blob/storage/ampps/%EC%8A%A4%ED%81%AC%EB%A6%B0%EC%83%B7%202015-10-02%20%EC%98%A4%ED%9B%84%207.02.13.png)
+
+
+> 설치후 MySQL Workbench를 실행한다.
+
+![](https://github.com/PROJECTLAMA/lama/blob/storage/ampps/%EC%8A%A4%ED%81%AC%EB%A6%B0%EC%83%B7%202015-10-02%20%EC%98%A4%ED%9B%84%207.02.57.png)
+
+좌측 상단에 + 버튼을 눌른다. (AMPPS에서 Apache와 MySQL이 Start 상태에서)
+
+> * Connection Name : lama
+* Hostname : localhost
+* username : gaeyoucom
+* password : lamapw
+입력후 Test Connection 한다.
+
+![](https://github.com/PROJECTLAMA/lama/blob/storage/ampps/%EC%8A%A4%ED%81%AC%EB%A6%B0%EC%83%B7%202015-10-02%20%EC%98%A4%ED%9B%84%207.03.38.png)
+
+> success를 확인 후 OK를 누른다.
+![](https://github.com/PROJECTLAMA/lama/blob/storage/ampps/%EC%8A%A4%ED%81%AC%EB%A6%B0%EC%83%B7%202015-10-02%20%EC%98%A4%ED%9B%84%207.03.49.png)
+
+> lama 데이터베이스를 누른다.
+
+![](https://github.com/PROJECTLAMA/lama/blob/storage/ampps/%EC%8A%A4%ED%81%AC%EB%A6%B0%EC%83%B7%202015-10-02%20%EC%98%A4%ED%9B%84%207.04.06.png)
+
+> 설치 완료
+
+![](https://github.com/PROJECTLAMA/lama/blob/storage/ampps/%EC%8A%A4%ED%81%AC%EB%A6%B0%EC%83%B7%202015-10-02%20%EC%98%A4%ED%9B%84%207.04.15.png)
+
+
+
+
