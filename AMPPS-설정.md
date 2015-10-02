@@ -93,16 +93,91 @@ print_r(get_loaded_extensions());
 
 # Github 클론
 
-> Source Tree에서 add Repository 버튼을 눌러 PROJECTLAMA를 클론한다.
+> github UI 툴을 이용하여 repository를 클론한다.
 
 > ```
 git repository 주소:
 https://github.com/PROJECTLAMA/lama.git
 ```
 
+![](https://github.com/PROJECTLAMA/lama/blob/storage/ampps/%EC%8A%A4%ED%81%AC%EB%A6%B0%EC%83%B7%202015-10-02%20%EC%98%A4%ED%9B%84%204.21.26.png)
+
+<a href="https://desktop.github.com/" target="_blank">github for windows 다운로드</a>
+
+
 ![](https://github.com/PROJECTLAMA/lama/blob/storage/ampps/%E1%84%89%E1%85%B3%E1%84%8F%E1%85%B3%E1%84%85%E1%85%B5%E1%86%AB%E1%84%89%E1%85%A3%E1%86%BA%202015-10-01%20%E1%84%8B%E1%85%A9%E1%84%92%E1%85%AE%205.05.47.png)
 
+<a href="https://www.sourcetreeapp.com/" target="_blank">SourceTree 다운로드</a>
 
-> 코딩 작업은 local에서 진행하고
 
-> 코딩이 완료되면 github에 최종본을 커밋 후 서버 담당자가 운영서버에 반영한다.
+# mysql 설정
+
+> AMPPS에서 MySql을 선택하고 Configuration을 클릭한다.
+
+![](https://github.com/PROJECTLAMA/lama/blob/storage/ampps/%EC%8A%A4%ED%81%AC%EB%A6%B0%EC%83%B7%202015-10-02%20%EC%98%A4%ED%9B%84%204.28.43.png)
+
+
+
+> password를 lamapw로 변경하고 저장한다.
+
+![](https://github.com/PROJECTLAMA/lama/blob/storage/ampps/%EC%8A%A4%ED%81%AC%EB%A6%B0%EC%83%B7%202015-10-02%20%EC%98%A4%ED%9B%84%204.28.55.png)
+
+
+> Control Center에서 MySql을 Start한다.
+
+![](https://github.com/PROJECTLAMA/lama/blob/storage/ampps/%EC%8A%A4%ED%81%AC%EB%A6%B0%EC%83%B7%202015-10-02%20%EC%98%A4%ED%9B%84%204.29.04.png)
+
+
+> 브라우저에서 주소창에 http://localhost:9000/phpmyadmin 입력해서 phpmyadmin에 접속한다.
+
+<a href="http://localhost:9000/phpmyadmin" target="_blank">phpmyadmin 접속</a>
+
+![](https://github.com/PROJECTLAMA/lama/blob/storage/ampps/%EC%8A%A4%ED%81%AC%EB%A6%B0%EC%83%B7%202015-10-02%20%EC%98%A4%ED%9B%84%204.30.54.png)
+
+> 좌측 메뉴에서 New를 눌러서 *gaeyoucom* 이라는 데이타베이스를 생성한다.
+* 종류: MyISAM
+* 데이터정렬방식: utf8_general_ci
+
+*데이터베이스 이름 변경 금지*
+
+> LAMA_FRIEND라는 테이블을 생성한다.
+* 종류: MyISAM
+* 데이터정렬방식: utf8_general_ci
+
+* 테이블 이름 만들때 접두어 LAMA_ 를 항상 사용
+
+```
+CREATE TABLE `LAMA_FRIEND` (
+  `IDX` int(11) unsigned NOT NULL AUTO_INCREMENT,
+  `USER_NAME` varchar(200) NOT NULL,
+  `REG_DATE` datetime NOT NULL,
+  PRIMARY KEY (`IDX`)
+) ENGINE=MyISAM AUTO_INCREMENT=1 DEFAULT CHARSET=utf8;
+```
+
+![](https://github.com/PROJECTLAMA/lama/blob/storage/ampps/%EC%8A%A4%ED%81%AC%EB%A6%B0%EC%83%B7%202015-10-02%20%EC%98%A4%ED%9B%84%204.31.13.png)
+
+
+
+# MILESTONE 테스트
+
+> 마일스톤은 bootstrap, angular.js, php, medoo, mysql을 이용하여 데이터를 추가/삭제하는 가장 기본적인 골격을 만들어서 github에 커밋해놓은 브랜치의 이름 입니다.
+> github에서 클론받은 소스의 브랜치를 milestone으로 변경한다.
+
+![](https://github.com/PROJECTLAMA/lama/blob/storage/ampps/%EC%8A%A4%ED%81%AC%EB%A6%B0%EC%83%B7%202015-10-02%20%EC%98%A4%ED%9B%84%204.44.38.png)
+
+> AMPPS 에서 apache와 mysql이 start 상태인지 확인하고, 주소창에 http://localhost:9000/app/를 입력한다.
+
+<a href="http://localhost:9000/app/" target="_blank">milestone 접속</a>
+
+![](https://github.com/PROJECTLAMA/lama/blob/storage/ampps/%EC%8A%A4%ED%81%AC%EB%A6%B0%EC%83%B7%202015-10-02%20%EC%98%A4%ED%9B%84%204.47.03.png)
+
+
+> 이름을 넣고 추가/삭제 해본다.
+
+![](https://github.com/PROJECTLAMA/lama/blob/storage/ampps/%EC%8A%A4%ED%81%AC%EB%A6%B0%EC%83%B7%202015-10-02%20%EC%98%A4%ED%9B%84%204.47.26.png)
+
+
+> milestone 브랜치는 기본골격을 만든 샘플이니, 실제작업은 master 브랜치나, 본인이 직접 브랜치를 만들어서 작업하시면 됩니다.
+
+> 코딩이 완료되면 master 브랜치에 최종본을 커밋 후 서버 담당자가 운영서버에 반영한다.
