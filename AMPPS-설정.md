@@ -187,7 +187,7 @@ CREATE TABLE `LAMA_FRIEND` (
 
 > MySQL Workbench는 mysql용 GUI 툴입니다.
 
-http://dev.mysql.com/downloads/file.php?id=457796 에 접속해서 로그인/회원가입한다. (오라클 로그인)
+아래에 접속해서 로그인/회원가입한다. (오라클 로그인)
 
 <a href="http://dev.mysql.com/downloads/workbench/" target="_blank">MySQL Workbench 다운로드 (Windows)</a>
 
