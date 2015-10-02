@@ -187,13 +187,13 @@ CREATE TABLE `LAMA_FRIEND` (
 
 > MySQL Workbench는 mysql용 GUI 툴입니다.
 
-아래에 접속해서 로그인/회원가입한다. (오라클 로그인)
+> 아래에 접속해서 로그인/회원가입한다. (오라클 로그인)
+
+> * windows 버전 설치전에 .NET framework를 설치해야함
 
 <a href="http://dev.mysql.com/downloads/workbench/" target="_blank">MySQL Workbench 다운로드 (Windows)</a>
 
 <a href="http://dev.mysql.com/downloads/file.php?id=457796" target="_blank">MySQL Workbench 다운로드 (Mac)</a>
-
-> * windows 버전 설치전에 .NET framework를 설치해야함
 
 ![](https://github.com/PROJECTLAMA/lama/blob/storage/ampps/%EC%8A%A4%ED%81%AC%EB%A6%B0%EC%83%B7%202015-10-02%20%EC%98%A4%ED%9B%84%207.02.04.png)
 
@@ -215,6 +215,7 @@ CREATE TABLE `LAMA_FRIEND` (
 ![](https://github.com/PROJECTLAMA/lama/blob/storage/ampps/%EC%8A%A4%ED%81%AC%EB%A6%B0%EC%83%B7%202015-10-02%20%EC%98%A4%ED%9B%84%207.03.38.png)
 
 > success를 확인 후 OK를 누른다.
+
 ![](https://github.com/PROJECTLAMA/lama/blob/storage/ampps/%EC%8A%A4%ED%81%AC%EB%A6%B0%EC%83%B7%202015-10-02%20%EC%98%A4%ED%9B%84%207.03.49.png)
 
 > lama 데이터베이스를 누른다.
