@@ -174,9 +174,14 @@ CREATE TABLE `LAMA_FRIEND` (
 
 
 
-# MILESTONE 테스트
+# 소스 클론
+
+github에서 소스를 나의 로컬에 클론한다.
+
+## MILESTONE 브랜치 테스트
 
 > 마일스톤은 bootstrap, angular.js, php, medoo, mysql을 이용하여 데이터를 추가/삭제하는 가장 기본적인 골격을 만들어서 github에 커밋해놓은 브랜치의 이름 입니다.
+
 > github에서 클론받은 소스의 브랜치를 milestone으로 변경한다.
 
 ![](https://github.com/PROJECTLAMA/lama/blob/storage/ampps/%EC%8A%A4%ED%81%AC%EB%A6%B0%EC%83%B7%202015-10-02%20%EC%98%A4%ED%9B%84%204.44.38.png)
