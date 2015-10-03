@@ -132,6 +132,19 @@ https://github.com/PROJECTLAMA/lama.git
 
 <a href="http://localhost:9000/phpmyadmin" target="_blank">phpmyadmin 접속</a>
 
+## 사용자 추가
+
+> 상단에 "사용자" 버전을 누르고 새로운 사용자를 추가한다. (사용자 메뉴가 안보이면 좌측 상단에서 홈을 누른다.)
+
+> * 사용자명 : gaeyoucom
+ * HOST : localhost
+ * 암호 : lamapw
+ * 전체적 권한: 모두체크 Y
+
+ 사용자를 추가후 저장한다.
+
+![](https://github.com/PROJECTLAMA/lama/blob/storage/ampps/%EC%8A%A4%ED%81%AC%EB%A6%B0%EC%83%B7%202015-10-03%20%EC%98%A4%ED%9B%84%207.11.09.png)
+
 ![](https://github.com/PROJECTLAMA/lama/blob/storage/ampps/%EC%8A%A4%ED%81%AC%EB%A6%B0%EC%83%B7%202015-10-02%20%EC%98%A4%ED%9B%84%204.30.54.png)
 
 > 좌측 메뉴에서 New를 눌러서 *gaeyoucom* 이라는 데이타베이스를 생성한다.
