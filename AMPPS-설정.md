@@ -145,6 +145,8 @@ https://github.com/PROJECTLAMA/lama.git
 
 ![](https://github.com/PROJECTLAMA/lama/blob/storage/ampps/%EC%8A%A4%ED%81%AC%EB%A6%B0%EC%83%B7%202015-10-03%20%EC%98%A4%ED%9B%84%207.11.09.png)
 
+## 데이타베이스 추가
+
 ![](https://github.com/PROJECTLAMA/lama/blob/storage/ampps/%EC%8A%A4%ED%81%AC%EB%A6%B0%EC%83%B7%202015-10-02%20%EC%98%A4%ED%9B%84%204.30.54.png)
 
 > 좌측 메뉴에서 New를 눌러서 *gaeyoucom* 이라는 데이타베이스를 생성한다.
